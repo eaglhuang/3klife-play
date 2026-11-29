@@ -1,4 +1,4 @@
-System.register(["./application.7a052ce7b.js"], function (_export, _context) {
+System.register(["./application.js"], function (_export, _context) {
   "use strict";
 
   var Application, application;
