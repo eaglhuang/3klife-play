@@ -1,0 +1,24 @@
+soldiers_sheet.png
+size: 2048,1396
+filter: Linear,Linear
+pma: false
+weapon_bow
+bounds: 1134,344,42,177
+torso
+bounds: 340,544,142,164
+helmet_back
+bounds: 2,544,188,164
+head
+bounds: 657,544,167,163
+leg_n
+bounds: 1504,1036,74,140
+leg_f
+bounds: 1674,1036,88,136
+arm_n
+bounds: 1835,1188,50,102
+arm_f
+bounds: 1941,1188,48,102
+bow_string
+bounds: 561,1300,3,48
+arrow
+bounds: 715,1300,143,16
