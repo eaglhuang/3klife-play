@@ -1,0 +1,1 @@
+[1,0,0,[["cc.JsonAsset",["_name","json"],1]],[[0,0,1,3]],[[0,"academy-reportcard-screen",{"id":"academy-reportcard-screen","version":1,"uiId":"AcademyReportCard","layer":"Popup","bundle":"lobby_ui","layout":"academy-reportcard-main","skin":"academy-reportcard-default","validation":{"allowMissingSkin":false,"devices":["phone-16-9","phone-19_5-9","tablet-4-3"]}}]],0,0,[],[],[]]
