@@ -1,0 +1,1 @@
+[1,0,0,[["cc.JsonAsset",["_name","json"],1]],[[0,0,1,3]],[[0,"life-marriage",{"_note":"先不能成親的武將（等使用者決定）；清掉名單即開放。提親門檻用 family-config 的 bondAffinityToMarry，機率用 bonding-config。","blockedIds":["da-qiao","zhen-ji","huang-yue-ying"]}]],0,0,[],[],[]]
