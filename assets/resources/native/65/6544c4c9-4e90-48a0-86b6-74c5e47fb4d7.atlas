@@ -1,0 +1,33 @@
+da_qiao_1.png
+size: 512,512
+filter: Linear,Linear
+pma: false
+pony
+bounds: 2,2,148,395
+skirt
+bounds: 154,2,266,291
+r_upper
+bounds: 424,2,80,158
+r_hand
+bounds: 424,164,56,96
+pauldron_r
+bounds: 424,264,76,95
+r_bracer
+bounds: 154,297,63,85
+pauldron_l
+bounds: 221,297,55,71
+
+da_qiao_2.png
+size: 512,512
+filter: Linear,Linear
+pma: false
+head
+bounds: 2,2,252,243
+torso
+bounds: 258,2,199,234
+r_leg
+bounds: 258,240,116,232
+l_leg
+bounds: 2,249,158,230
+l_arm
+bounds: 378,240,95,230

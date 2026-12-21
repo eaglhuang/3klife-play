@@ -1,0 +1,38 @@
+sima_yi_1.png
+size: 512,512
+filter: Linear,Linear
+pma: false
+head
+bounds: 2,2,288,379
+l_arm
+bounds: 294,2,139,257
+r_leg
+bounds: 294,263,116,223
+r_hand
+bounds: 414,263,74,124
+pauldron_l
+bounds: 2,385,52,120
+r_bracer
+bounds: 58,385,100,100
+
+sima_yi_2.png
+size: 512,512
+filter: Linear,Linear
+pma: false
+pony
+bounds: 2,2,247,336
+torso
+bounds: 253,2,226,233
+l_leg
+bounds: 253,239,140,218
+pauldron_r
+bounds: 2,342,174,131
+
+sima_yi_3.png
+size: 512,512
+filter: Linear,Linear
+pma: false
+skirt
+bounds: 2,2,338,236
+r_upper
+bounds: 2,242,206,170
