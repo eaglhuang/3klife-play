@@ -1,0 +1,1 @@
+[1,0,0,[["cc.JsonAsset",["_name","json"],1]],[[0,0,1,3]],[[0,"general-bust-crop-overrides",{"$comment":"沒半身圖時全身裁半身的人工校正（原圖比例 0～1）：eyeY 眼睛高、cx 臉中心、headTop 頭冠頂。只填量測不準的人。","version":1,"entries":{"cao-xian":{"eyeY":0.15,"headTop":0.07}}}]],0,0,[],[],[]]
